@@ -15,7 +15,9 @@ Word is picky about details that generic XML writers get wrong. minidocx follows
 ## Example
 
 ```sh
-python example_cv.py cv.docx
+git clone https://github.com/ulliiiiiiiii/docx-cv-builder
+cd docx-cv-builder
+python3 example_cv.py cv.docx
 ```
 
 builds the CV of a made-up person, A4 with 2 cm margins. For a PDF, let LibreOffice convert it:
